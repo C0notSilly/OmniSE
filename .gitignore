@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.DS_Store
+
+# Data, media and training outputs
+*.jsonl
+*.parquet
+*.mp4
+data/
+annotations/
+media/
+runs/
+wandb/
+*.safetensors
+*.pt
